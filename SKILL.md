@@ -71,7 +71,7 @@ Carousels (deck specs): same loop — write the deck (set `"handle"` to the user
 | model | `src` (+`scale`,`spin`,`tilt`,`position`,`light`,`fill`) | 3D model rendered in Advanced 3D |
 | custom | `jsx` | anything else, via core helpers — or a full raea composition ([reference/raea.md](reference/raea.md)) |
 
-Fields: [reference/scenes.md](reference/scenes.md), sound: [reference/sound.md](reference/sound.md), 3D models: [reference/3d.md](reference/3d.md), free model sources: [reference/3d-sources.md](reference/3d-sources.md), free fonts/SVG/sfx/preset sources and how Synfig/Glaxnimate/OpenToonz/Friction/Pencil2D/SVG.js output gets in: [reference/assets.md](reference/assets.md).
+Fields: [reference/scenes.md](reference/scenes.md), sound: [reference/sound.md](reference/sound.md), 3D models: [reference/3d.md](reference/3d.md), free model sources: [reference/3d-sources.md](reference/3d-sources.md), free fonts/SVG/sfx/preset sources and how Synfig/Glaxnimate/OpenToonz/Friction/Pencil2D/SVG.js output gets in: [reference/assets.md](reference/assets.md). Live 3D search: if `API_KEY_3DGARDEN_APP` is set, the 3DGarden MCP server is available — search it for models instead of only the static sources ([setup](README.md#asset-3d-via-3dgarden-mcp)).
 
 **Effects:** `"fx":["grid","rgbIn"]` at spec or scene level, ≤ 1 each. Presets: `grid liquid paper grain vignette glow rgbIn blurIn sweep float glitch`. See [reference/fx.md](reference/fx.md).
 

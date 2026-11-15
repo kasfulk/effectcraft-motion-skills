@@ -59,6 +59,48 @@ Referensi:
 - [Workflow: idea to MP4](reference/workflow.md)
 - [Platform notes: macOS + Linux](PLATFORM-NOTES.md)
 
+## Asset 3D via 3DGarden MCP
+
+[3DGarden](https://www.3dgarden.app/browse) menyediakan server MCP untuk mencari dan mengunduh asset 3D. Server ini **opt-in**: hanya dipakai kalau `API_KEY_3DGARDEN_APP` ada di environment.
+
+```sh
+[ -n "$API_KEY_3DGARDEN_APP" ] && echo set || echo unset
+```
+
+Daftarkan sekali per harness. Claude Code:
+
+```sh
+claude mcp add --transport http 3dgarden https://www.3dgarden.app/mcp \
+  --header "Authorization: Bearer $API_KEY_3DGARDEN_APP"
+```
+
+Harness lain (omp, Codex, Cursor) — tambahkan entri ini ke `mcpServers`:
+
+```json
+{
+  "mcpServers": {
+    "3dgarden": {
+      "type": "http",
+      "url": "https://www.3dgarden.app/mcp",
+      "headers": { "Authorization": "Bearer ${API_KEY_3DGARDEN_APP}" }
+    }
+  }
+}
+```
+
+Hermes — tambahkan ke `mcp_servers` di `~/.hermes/config.yaml`:
+
+```yaml
+mcp_servers:
+  3dgarden:
+    url: https://www.3dgarden.app/mcp
+    headers:
+      Authorization: "Bearer ${API_KEY_3DGARDEN_APP}"
+    enabled: true
+```
+
+Kalau key tidak ada, lewati server ini dan pakai sumber statis di [3d-sources.md](reference/3d-sources.md). Model yang diunduh ditaruh di `assets/3d/` atau path relatif spec — lihat [3D models](reference/3d.md).
+
 Tes unit (cepat, tanpa render):
 
 ```sh

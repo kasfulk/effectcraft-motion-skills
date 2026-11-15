@@ -13,6 +13,7 @@ the video description or the spec's `source`/`outro` text.
 | [ambientcg.com](https://ambientcg.com) | PBR textures and HDRIs (no models) | jpg/png/hdr | CC0 | material detail, lit background |
 | [KhronosGroup/glTF-Sample-Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) | reference models (`BoxTextured`, `DamagedHelmet`, `Avocado`) | GLB | per-model, mostly CC0/CC-BY | regression checks for this scene type |
 | [sketchfab.com](https://sketchfab.com) | ~1M models, anything exists | GLB on many | mixed — filter *Downloadable* + CC | last resort for an object the others lack |
+| [3DGarden](https://www.3dgarden.app/browse) | searchable MCP server | GLB | check per model | live search when `API_KEY_3DGARDEN_APP` is set — see [README](../README.md#asset-3d-via-3dgarden-mcp) |
 
 Paid, listed only so you know what they cost you: KitBash3D, CGTrader, TurboSquid, Greyscalegorilla.
 They ship FBX/OBJ, so every asset needs a Blender pass (File ▸ Export ▸ glTF 2.0 Binary). The free
